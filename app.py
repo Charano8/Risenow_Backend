@@ -112,8 +112,8 @@ def sync_data():
         return jsonify({"message": "Sync successful"}), 200
     except Exception as e:
         return jsonify({"error": str(e)}), 500
-    finally:
-        cur.close()
+    finally:w
+    cur.close()
 
 @app.route('/forgot-password', methods=['POST'])
 def forgot_password():
